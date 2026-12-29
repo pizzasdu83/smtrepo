@@ -231,3 +231,24 @@ SHA256: 96c0b237e42a3ac92ad70daf0fe17426d825e232fc2e4fa8da32bff39cad674c
 MD5sum: c5609fc934d6e20af02b9a5395f1d6fe
 Filename: pkgs/com.xsxs18.lumenboard_1.8.0_iphoneos-arm64.deb
 Sileodepiction: https://raw.githubusercontent.com/pizzasdu83/ressources/refs/heads/main/repo/board/depiction.json
+
+Package: ws.hbang.common
+Name: Cephei Tweak Support
+Depends: firmware (>= 15.0)
+Icon: https://img.chariz.cloud/icon/cephei/icon@3x.png
+Description: Support library for tweaks
+Maintainer: HASHBANG Productions <support@hbang.ws>
+Author: HASHBANG Productions <support@hbang.ws>
+Section: Utilities
+Architecture: iphoneos-arm64
+Version: 2.1
+Support: https://hashbang.productions/support/
+Tag: role::developer, compatible_min::ios15.0
+Depiction: https://chariz.com/get/cephei
+Size: 274138
+Installed-Size: 268
+SHA1: 78a6e1b355d95517723eeb97e1b06c553a77b28e
+SHA256: 57bce73c7b10bb7d97230ffc956b10b3a2f3e68fc84407e4fbde157ac09728f5
+MD5sum: 0a2acfb886f23ace8fbb9f720005247a
+Filename: pkgs/ws.hbang.common_2.1_iphoneos-arm64.deb
+Sileodepiction: https://chariz.com/get/cephei
